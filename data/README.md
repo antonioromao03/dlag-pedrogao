@@ -68,9 +68,9 @@ The DEM comes from the public AWS copy, so the OpenTopography key and plugin are
 
 Together 48,049 ha (GIS). That is higher than the 28,914 ha (Pedrógão only) and 45,328 ha (five-fire complex) figures in the Part 1 brief; report which figure each comparison uses. `deliverables/dataset_catalog.md` lists all the burnt-area figures side by side.
 
-**Extra training fires** (ICNF 2017, start date, GIS area): Lousã 15 Oct, 67,911 ha; Arganil 15 Oct, 47,200 ha; Sertã (Ermida) 15 Oct, 35,422 ha; Sertã (Várzea dos Cavaleiros) 23 Jul, 33,712 ha; Alvaiázere 11 Aug, 23,760 ha; Figueira da Foz 15 Oct, 21,184 ha; Vouzela 15 Oct, 21,086 ha; Alcobaça 15 Oct, 17,290 ha. Each needs its own Sentinel-2 pre/post pair, which the script does not fetch.
+**Extra training fires** (ICNF 2017, start date, GIS area): Lousã 15 Oct, 67,911 ha; Arganil 15 Oct, 47,200 ha; Sertã (Ermida) 15 Oct, 35,422 ha; Sertã (Várzea dos Cavaleiros) 23 Jul, 33,712 ha; Alvaiázere 11 Aug, 23,760 ha; Figueira da Foz 15 Oct, 21,184 ha; Vouzela 15 Oct, 21,086 ha; Alcobaça 15 Oct, 17,290 ha. Each needs its own Sentinel-2 pre/post pair, which the script does not fetch. **Not used:** the project trains on the Colomba et al. (2022) benchmark instead (see `notebooks/01_data_exploration.ipynb`, section 5.6). Sertã (15 Oct) re-burns 477 ha of the June scar, and Alvaiázere lies inside the 5 km test AOI.
 
-**Benchmark folds:** `satellite_data.csv` lists 73 fires, 50 of them with a pre-fire date. Nine EMSR207 AOIs are included, all in fold `coral` (which also holds EMSR250 from October 2017 in Portugal and EMSR372 from 2019 near Sertã). Leave the whole `coral` fold out of training so the Pedrógão test fire stays unseen.
+**Benchmark folds:** `satellite_data.csv` lists 73 fires, and every fire folder holds at least one Sentinel-2 image before and one after the fire. (The CSV's `pre_date` column is filled for only 50 fires, but it does not describe the files on disk.) Nine EMSR207 AOIs are included, all in fold `coral` (which also holds EMSR250 from October 2017 in Portugal and EMSR372 from 2019 near Sertã). Leave the whole `coral` fold out of training so the Pedrógão test fire stays unseen.
 
 **FIRMS:** between 17 and 24 June 2017, 402 MODIS and 1,973 VIIRS S-NPP detections fall inside the fire box (lon −8.45 to −7.90, lat 39.70 to 40.25).
 
