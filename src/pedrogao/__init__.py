@@ -2,6 +2,8 @@
 
 Modules:
     paths      project folders (import these instead of hard-coding paths)
+    raster     read the layers in data/processed (no-data masking, DN to reflectance)
+    viz        plotting helpers for maps on the shared grid
     baselines  spectral-index baselines (NBR, dNBR)
     dataset    tiling, normalisation and train/val/test splits
     models     model definitions

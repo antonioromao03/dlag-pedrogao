@@ -8,6 +8,7 @@ RAW = DATA / "raw"              # downloads from data/download_data.py (not in g
 INTERIM = DATA / "interim"      # QGIS outputs: reprojected, clipped, rasterized layers (not in git)
 PROCESSED = DATA / "processed"  # model-ready tiles and labels (not in git)
 OUTPUTS = ROOT / "outputs"      # checkpoints, predictions, logs (not in git)
+FIGURES = ROOT / "deliverables" / "figures"  # figures for the report and slides (in git)
 
 SENTINEL2 = RAW / "sentinel2"
 ICNF = RAW / "icnf"

@@ -6,7 +6,7 @@ Course project for **Deep Learning in Analysis of Geohazards**, AGH University o
 
 - **Part 1, understanding the geohazard and its data:** done. See `deliverables/Part_1_Brief.pdf` (slides) and `deliverables/dataset_catalog.md` (what to download for each dataset, with priority, resolution, format, licence and caveats).
 - **Data:** downloaded and checked. See `data/README.md`.
-- **Final project:** direction not chosen yet. Candidates: burnt-area segmentation, burn-severity mapping, wildfire susceptibility mapping.
+- **Final project:** burnt-area segmentation from a Sentinel-2 pre/post pair (14 June / 4 July 2017), with the Pedrógão Grande fire as the unseen test case. Training-data source still to be decided: the Colomba et al. (2022) benchmark without its `coral` fold, other 2017 Portuguese fires from ICNF, or both. Data exploration: `notebooks/01_data_exploration.ipynb` (figures in `deliverables/figures/`).
 
 ## Layout
 
